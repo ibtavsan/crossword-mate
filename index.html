@@ -14,7 +14,7 @@
                  script-src 'self' 'unsafe-inline';
                  style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
                  font-src https://fonts.gstatic.com;
-                 connect-src https://api.dictionaryapi.dev https://api.datamuse.com;
+                 connect-src https://api.dictionaryapi.dev https://api.datamuse.com https://*.vercel-insights.com;
                  img-src 'self' data:;
                  object-src 'none';" />
 
@@ -741,6 +741,14 @@
       .btn { width: 100%; }
     }
   </style>
+
+  <!-- ════════════════════════════════════════════════════════════
+       Vercel Web Analytics
+       ════════════════════════════════════════════════════════════ -->
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 
